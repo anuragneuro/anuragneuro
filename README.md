@@ -17,5 +17,5 @@ I'm a Neuroscience PhD student and graduate researcher exploring the **gut–bra
 - **Data & Stats:** R (`tidyverse`, `phyloseq`, `ggplot2`, `randomForest`, `Boruta`), Bash
 
 ### 📫 How to Reach Me
-- **LinkedIn:** https://linkedin.com/in/www.linkedin.com/in/iamanuragtyagi 
+- **LinkedIn:** www.linkedin.com/in/iamanuragtyagi 
 - **Instagram:** https://instagram.com/tyagi_et_al 

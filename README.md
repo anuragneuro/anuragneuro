@@ -18,4 +18,5 @@ I'm a Neuroscience PhD student and graduate researcher exploring the **gut–bra
 
 ### 📫 How to Reach Me
 - **LinkedIn:** www.linkedin.com/in/iamanuragtyagi 
-- **Instagram:** https://instagram.com/tyagi_et_al 
+- **Instagram:** https://instagram.com/tyagi_et_al
+- **MyWebsite:** https://anuragneuro.github.io/
